@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>G.B.N POLYTECHNIC NILOKHERI</title>
+
+<link rel="stylesheet" href="project_style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🎓 G.B.N POLYTECHNIC NILOKHERI</h1>
+</header>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="card">
+
+<h2>Admin Login</h2>
+
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+
+<br>
+
+<button onclick="login()">Login</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+<!-- MAIN SYSTEM -->
+
+<div id="system" style="display:none">
+
+<!-- ADD STUDENT -->
+
+<div class="card">
+
+<h2>Add / Edit Student</h2>
+
+<input id="name" placeholder="Student Name">
+<input id="father" placeholder="Father Name">
+<input id="roll" placeholder="Roll Number">
+<input id="ppp" placeholder="PPP ID">
+<input id="email" placeholder="Gmail ID">
+<input id="contact" placeholder="Contact Number">
+<input id="goal" placeholder="Student Goal">
+
+<br>
+
+<select id="branch">
+<option>Computer</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>Electrical</option>
+<option>Chemical</option>
+<option>IC</option>
+</select>
+
+<select id="year">
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+</select>
+
+<br>
+
+<input type="file" id="photo">
+
+<br>
+
+<button onclick="addStudent()">Save Student</button>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="card">
+
+<h2>Search Student</h2>
+
+<input id="searchInput" placeholder="Search Name or Roll">
+
+<select id="searchBranch">
+<option value="">Branch</option>
+<option>Computer</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>Electrical</option>
+<option>Chemical</option>
+<option>IC</option>
+</select>
+
+<select id="searchYear">
+<option value="">Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+</select>
+
+<br>
+
+<button onclick="searchStudent()">Search</button>
+<button onclick="displayStudents()">Show All</button>
+
+</div>
+
+<!-- EXPORT -->
+
+<div class="card">
+
+<h2>Export Data</h2>
+
+<button onclick="exportExcel()">Export Excel</button>
+<button onclick="exportPDF()">Export PDF</button>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="card">
+
+<h2>📊 Dashboard</h2>
+
+<div id="dashboard"></div>
+
+</div>
+
+<div id="records"></div>
+
+</div>
+
+<script src="java.js"></script>
+
+</body>
+</html>

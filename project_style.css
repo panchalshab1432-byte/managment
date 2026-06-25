@@ -1,0 +1,188 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY - TRICOLOR BACKGROUND */
+body{
+background: linear-gradient(
+to bottom,
+#FF9933 0%,
+#FFFFFF 50%,
+#138808 100%
+);
+min-height:100vh;
+}
+
+/* HEADER */
+header{
+background: linear-gradient(to right,#FF9933,#FFFFFF,#138808);
+padding:20px;
+text-align:center;
+color:#000;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* CARD DESIGN */
+.card{
+background:rgba(255,255,255,0.95);
+margin:20px auto;
+padding:20px;
+border-radius:15px;
+width:90%;
+max-width:900px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+border-left:8px solid #FF9933;
+border-right:8px solid #138808;
+}
+
+/* HEADINGS */
+h2{
+text-align:center;
+margin-bottom:15px;
+color:#0a3d62;
+}
+
+/* INPUT FIELDS */
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+outline:none;
+transition:0.3s;
+}
+
+input:focus, select:focus{
+border-color:#138808;
+box-shadow:0 0 5px #138808;
+}
+
+/* BUTTONS */
+button{
+background:linear-gradient(to right,#FF9933,#138808);
+color:white;
+border:none;
+padding:10px 15px;
+margin:5px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+opacity:0.9;
+}
+
+/* LOGIN MESSAGE */
+#loginMsg{
+color:red;
+text-align:center;
+margin-top:10px;
+}
+
+/* STUDENT CARD */
+.studentCard{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+margin:10px 0;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+border-left:6px solid #FF9933;
+border-right:6px solid #138808;
+}
+
+/* STUDENT IMAGE */
+.studentCard img{
+width:80px;
+height:80px;
+object-fit:cover;
+border-radius:50%;
+border:3px solid #138808;
+margin-right:10px;
+}
+
+/* TEXT SECTION */
+.studentCard div{
+flex:1;
+font-size:14px;
+}
+
+/* BUTTON AREA */
+.studentCard button{
+margin:3px;
+font-size:12px;
+padding:6px 10px;
+}
+
+/* BRANCH TITLE */
+.branchTitle{
+background:#FF9933;
+color:white;
+padding:8px;
+margin-top:20px;
+border-radius:8px;
+font-weight:bold;
+text-align:center;
+}
+
+/* YEAR TITLE */
+.yearTitle{
+background:#138808;
+color:white;
+padding:6px;
+margin-top:10px;
+border-radius:8px;
+text-align:center;
+}
+
+/* DASHBOARD */
+#dashboard{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.stat{
+background:white;
+padding:15px;
+border-radius:10px;
+width:120px;
+text-align:center;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+border-top:5px solid #FF9933;
+border-bottom:5px solid #138808;
+}
+
+/* RECORDS */
+#records{
+width:90%;
+margin:auto;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+
+.studentCard{
+flex-direction:column;
+text-align:center;
+}
+
+.studentCard img{
+margin-bottom:10px;
+}
+
+}
